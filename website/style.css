@@ -1,3 +1,17 @@
+/* https://coolors.co/palette/001219-005f73-0a9396-94d2bd-e9d8a6-ee9b00-ca6702-bb3e03-ae2012-9b2226 */
+
 body {
-    background-color: rgb(211, 154, 238);
+    background-color: #E9D8A6;
 }
+
+h1 {
+    background-color: #EE9B00;
+    color: #001219;
+    text-align: center;
+    /* border-style: dashed; */
+    padding: 50px;
+    margin-left: 300px;
+    margin-right: 300px;
+    border-radius: 50px;
+}
+
