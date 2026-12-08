@@ -38,3 +38,15 @@ nav ul li a:hover {
     background-color: #0A9396;
     color: #EE9B00;
 }
+
+#content {
+    margin: 50px;
+}
+
+.pullquote {
+    font-size: 2.5em;
+    background-color: #94D2BD;
+    padding: 25px;
+    margin-left: 75px;
+    margin-right: 75px;
+}
