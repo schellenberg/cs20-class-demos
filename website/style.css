@@ -60,3 +60,24 @@ nav ul li a:hover {
 .zoomImage:hover {
     width: 600px;
 }
+
+@media (max-width: 700px) {
+    #content {
+        margin: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    h1 {
+        margin-left: 20px;
+        margin-right: 20px;
+        padding: 20px;
+        font-size: 1.5em;
+    }
+
+    nav ul li a {
+        font-size: 1.5em;
+    }
+}
